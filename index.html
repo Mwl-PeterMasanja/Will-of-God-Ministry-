@@ -1,78 +1,91 @@
 <!DOCTYPE html>
-<html lang="sw">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Will of God Ministry - Mwl Peter Francis Masanja</title>
+<title>Will of God Ministry</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222}
-header{background:#0a1a3c;color:white;text-align:center;padding:30px 15px}
-header img{width:120px;height:120px;border-radius:50%;border:3px solid #d4af37;background:white;object-fit:cover}
-h1{color:#d4af37;margin:10px 0 5px;font-size:28px}
-.btn{display:inline-block;background:#d4af37;color:#0a1a3c;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:8px}
-.btn2{background:#0a1a3c;color:white}
-section{max-width:800px;margin:20px auto;background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
-.book-cover{width:100%;max-width:380px;display:block;margin:0 auto;border-radius:10px;border:3px solid #d4af37}
-.sura{border-left:4px solid #d4af37;padding-left:12px;margin:22px 0}
-.sura h3{color:#0a1a3c;margin:0}
-footer{background:#0a1a3c;color:white;text-align:center;padding:20px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;background:white;position:sticky;top:0;z-index:10;box-shadow:0 1px 5px rgba(0,0,0,0.1)}
+.logo-area{display:flex;align-items:center;gap:10px}
+.logo-area img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #d4af37}
+.logo-area b{font-size:15px;color:#0a1a3c;line-height:1.1}
+.logo-area small{color:#777;font-size:11px}
+.menu{font-size:26px;cursor:pointer}
+.hero{padding:25px 18px;background:#f8f9ff}
+.hero h1{font-size:32px;color:#0a1a3c;line-height:1.2}
+.hero h1 span{color:#2e5bff}
+.hero p{margin:15px 0;color:#555;line-height:1.6;font-size:15px}
+.btn{display:inline-block;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:14px;margin:5px 5px 5px 0}
+.btn-blue{background:#2e5bff;color:white}
+.btn-white{background:white;color:#0a1a3c;border:1px solid #ddd}
+.hero-img{width:100%;border-radius:15px;margin-top:20px;object-fit:cover;height:300px}
+.card{margin:20px 15px;background:white;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-body{padding:20px}
+.card-body h2{color:#0a1a3c;font-size:22px;margin-bottom:10px}
+.card-body p{color:#555;line-height:1.6;font-size:14px}
+section{padding:10px 15px}
+.book{border:2px solid #d4af37;border-radius:15px;padding:20px;text-align:center;background:#fffdf0}
+.book img{width:100%;max-width:340px;border-radius:10px;border:3px solid #d4af37}
+.sura{text-align:left;border-left:4px solid #d4af37;padding-left:12px;margin:15px 0}
+.sura h3{font-size:16px;color:#0a1a3c}
+.sura p{font-size:14px;color:#555}
+footer{background:#0a1a3c;color:white;text-align:center;padding:25px}
 </style>
 </head>
 <body>
 
 <header>
+<div class="logo-area">
 <img src="logo.png" alt="Logo">
-<h1>WILL OF GOD MINISTRY</h1>
-<p>Mwl. Peter Francis Masanja</p>
-<p>Shinyanga - Tanzania | 0686771088</p>
-<a class="btn" href="#kitabu">📖 SOMA KITABU</a>
-<a class="btn btn2" href="https://wa.me/255686771088">WhatsApp</a>
+<div><b>WILL OF GOD<br>MINISTRY</b><br><small>Shinyanga, Tanzania</small></div>
+</div>
+<div class="menu">☰</div>
 </header>
 
-<section>
-<h2>Karibu Will of God Ministry</h2>
-<p>Karibu kwenye huduma ya Mwl. Peter Francis Masanja. Tunahubiri Neno la Mungu na Maombi yenye nguvu. Mungu akubariki.</p>
-<p><b>Shetani hamwogopi mtu anayeomba sana, anamwogopa yule mwenye ufahamu na Neno la Mungu.</b></p>
-</section>
+<div class="hero">
+<h1>Teaching the <span>Word of God</span> & The Power of <span>Prayer</span></h1>
+<p>Welcome to Will of God Ministry. We are committed to spreading the Gospel, building faith, and transforming lives through the Word and Prayer.</p>
+<a class="btn btn-blue" href="#kitabu">Explore Teachings ↓</a>
+<a class="btn btn-white" href="#kitabu">Our Ministries</a>
+<img src="logo.png" class="hero-img" alt="Mwl Peter Francis Masanja Preaching" style="object-fit:contain;background:#0a1a3c;">
+<p style="text-align:center;font-size:13px;color:#888;">Mwl. Peter Francis Masanja - Founder, Will of God Ministry</p>
+</div>
+
+<div class="card">
+<img src="jalada.png" alt="Bible">
+<div class="card-body">
+<h2>Rooted in the Word, Empowered by Prayer</h2>
+<p>“Shetani hamwogopi mtu anayeomba sana, anamwogopa yule mwenye ufahamu na Neno la Mungu.” Maombi bila Neno ni kelele. Neno bila maombi ni habari. Lakini Maombi + Neno = Nguvu.</p>
+</div>
+</div>
 
 <section id="kitabu">
-<h2 style="text-align:center;color:#0a1a3c;">📖 KITABU CHETU KIPYA</h2>
-<img src="jalada.png" class="book-cover">
-<h2 style="text-align:center;">UHUSIANO WA MAOMBI NA NENO LA MUNGU</h2>
-<p style="text-align:center;"><i>Siri ya Maombi Yenye Nguvu na Majibu - Na Mwl. Peter Francis Masanja</i></p>
-
-<p><b>Utangulizi:</b> Maombi bila Neno ni kelele. Neno bila maombi ni habari. Lakini Maombi + Neno = Nguvu. Yesu alimshinda Shetani kwa kusema "IMEANDIKWA."</p>
-
-<div class="sura"><h3>Sura 1: Mwombaji Bila Neno ni Kama Gari Bila Usukani</h3><p>Gari lina injini lakini bila usukani halifiki. Neno ndilo usukani wa maombi yako. "Neno lako ni taa ya miguu yangu." - Zaburi 119:105</p></div>
-
-<div class="sura"><h3>Sura 2: Ahadi za Mungu</h3><p>Siri, Nguvu, Uponyaji na Ulinzi. "Alituma neno lake akawaponya." - Zaburi 107:20. Mshike Mungu kwa Neno lake mwenyewe.</p></div>
-
-<div class="sura"><h3>Sura 3: Kujua Wajibu Wako</h3><p>Kuombea mvua, nchi na watumishi wa Mungu. Sio kazi ya wachungaji tu, ni wajibu wa kila muumini.</p></div>
-
-<div class="sura"><h3>Sura 4: Kujua Chanzo cha Tatizo</h3><p>Kama Daudi na Danieli, usiombe juu juu. Ingia ndani ya Neno, Mungu atakuonyesha mzizi wa tatizo.</p></div>
-
-<div class="sura"><h3>Sura 5: Kanuni za Maombi</h3><p>Nia njema, Imani, Jina la Yesu, na Roho Mtakatifu. Bila kanuni hizi maombi ni mbegu juu ya mwamba.</p></div>
-
-<div class="sura"><h3>Sura 6: Kujua Mapenzi ya Mungu</h3><p>Yesu Gethsemane: "Si mapenzi yangu, bali mapenzi yako." Neno ndilo mapenzi yake yaliyoandikwa.</p></div>
-
-<div class="sura"><h3>Sura 7: Kupigana Vita vya Kiroho</h3><p>Silaha ya Ukimya, Hekima, Neno na Maombi. "IMEANDIKWA" ndiyo upanga wetu.</p></div>
-
-<div class="sura"><h3>Sura 8: Kutambua Majira</h3><p>Kila jambo lina majira yake. Jifunze kusubiri majira ya Mungu bila kukata tamaa.</p></div>
-
-<div class="sura"><h3>Sura 9: Uwezo wa Mungu</h3><p>Aliyefungua Bahari ya Shamu na kumfufua Lazaro, huyo huyo anasikia maombi yako leo.</p></div>
-
-<div class="sura"><h3>Sura 10: Kujenga Imani</h3><p>Imani huja kwa kusikia Neno la Kristo. Soma Neno kila siku, imani itakua.</p></div>
-
-<div class="sura"><h3>Sura 11: Faida za Kuomba Kwa Neno</h3><p>Amani, uhakika wa majibu, ulinzi, ukuaji na ushindi dhidi ya dhambi.</p></div>
-
-<div class="sura"><h3>Sura 12: Madhara ya Kutokuomba</h3><p>Udhaifu wa kiroho, kuingia majaribuni na kushindwa na adui. Asiyeomba ni askari vitani bila silaha.</p></div>
-
-<p style="text-align:center;"><b>Hitimisho: IMEANDIKWA.</b><br>Omba kwa Neno. Simama juu ya Neno. Mungu akubariki.</p>
-<p style="text-align:center;"><a class="btn" href="https://wa.me/255686771088">Pata Kitabu Kamili - WhatsApp</a></p>
+<div class="book">
+<h2>📖 KITABU CHETU KIPYA</h2>
+<img src="jalada.png">
+<h2 style="color:#0a1a3c;margin:15px 0;">UHUSIANO WA MAOMBI NA NENO LA MUNGU</h2>
+<p><i>Siri ya Maombi Yenye Nguvu na Majibu - Na Mwl. Peter Francis Masanja</i></p>
+<div class="sura"><h3>Sura 1: Mwombaji Bila Neno ni Kama Gari Bila Usukani</h3><p>Neno ndilo usukani. Zaburi 119:105</p></div>
+<div class="sura"><h3>Sura 2: Ahadi za Mungu</h3><p>Siri, Nguvu, Uponyaji, Ulinzi. Zaburi 107:20</p></div>
+<div class="sura"><h3>Sura 3: Kujua Wajibu Wako</h3><p>Kuombea mvua, nchi na watumishi wa Mungu.</p></div>
+<div class="sura"><h3>Sura 4: Kujua Chanzo cha Tatizo</h3><p>Kama Daudi na Danieli, tafuta mzizi wa tatizo.</p></div>
+<div class="sura"><h3>Sura 5: Kanuni za Maombi</h3><p>Nia njema, Imani, Jina la Yesu, Roho Mtakatifu.</p></div>
+<div class="sura"><h3>Sura 6: Kujua Mapenzi ya Mungu</h3><p>“Si mapenzi yangu, bali mapenzi yako.”</p></div>
+<div class="sura"><h3>Sura 7: Vita vya Kiroho</h3><p>Silaha ya Ukimya, Hekima, Neno na Maombi. IMEANDIKWA!</p></div>
+<div class="sura"><h3>Sura 8: Kutambua Majira</h3><p>Kila jambo lina majira yake. Subiri majira ya Mungu.</p></div>
+<div class="sura"><h3>Sura 9: Uwezo wa Mungu</h3><p>Aliyefungua Bahari ya Shamu anasikia maombi yako leo.</p></div>
+<div class="sura"><h3>Sura 10: Kujenga Imani</h3><p>Imani huja kwa kusikia Neno la Kristo.</p></div>
+<div class="sura"><h3>Sura 11: Faida za Kuomba Kwa Neno</h3><p>Amani, uhakika, ulinzi na ushindi.</p></div>
+<div class="sura"><h3>Sura 12: Madhara ya Kutokuomba</h3><p>Asiyeomba ni askari vitani bila silaha.</p></div>
+<p><b>Hitimisho: IMEANDIKWA.</b></p>
+<a class="btn btn-blue" href="https://wa.me/255686771088">Pata Kitabu Kamili - WhatsApp</a>
+</div>
 </section>
 
 <footer>
-<p>Will of God Ministry - Mwl. Peter Francis Masanja<br>0686771088 | Shinyanga, Tanzania</p>
+<p>Will of God Ministry<br>Mwl. Peter Francis Masanja<br>0686771088 | Shinyanga, Tanzania</p>
 </footer>
 
 </body>
