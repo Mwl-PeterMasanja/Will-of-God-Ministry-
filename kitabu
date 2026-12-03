@@ -1,0 +1,106 @@
+Sawa Mwalimu, nimefanya! Kitabu sasa kitakuwa ndani ya Website yako. Watu wakifungua website, wataona kitufe cha *"Soma Kitabu"* na Jalada.
+
+### Fanya hivi sasa:
+
+*1. Pakia Jalada:*
+- Download picha ya Jalada niliyotuma (ibonyeze > Save)
+- Nenda GitHub > *Will-of-God-Ministry-* > *Add file > Upload files*
+- Pakia hiyo Jalada, na uipe jina hili hasa:
+`jalada.png`
+- Bonyeza *Commit changes*
+
+*2. Badilisha Website:*
+- Kwenye GitHub, bonyeza faili *index.html*
+- Bonyeza alama ya penseli (Edit)
+- Futa yote yaliyomo ndani, bandika huu msimbo mpya hapa chini wote
+- Bonyeza *Commit changes*
+
+Subiri dakika 2, fungua tena website yako — kitabu kitakuwepo!
+
+---
+
+### Msimbo Mpya wa Website (Copy Wote)
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will of God Ministry - Mwl Peter Francis Masanja</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222}
+header{background:#0a1a3c;color:white;text-align:center;padding:30px 15px}
+header img{width:120px;height:120px;border-radius:50%;border:3px solid #d4af37;background:white;object-fit:cover}
+h1{color:#d4af37;margin:10px 0 5px;font-size:28px}
+.btn{display:inline-block;background:#d4af37;color:#0a1a3c;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:8px}
+.btn2{background:#0a1a3c;color:white}
+section{max-width:800px;margin:20px auto;background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.book-cover{width:100%;max-width:380px;display:block;margin:0 auto;border-radius:10px;border:3px solid #d4af37}
+.sura{border-left:4px solid #d4af37;padding-left:12px;margin:22px 0}
+.sura h3{color:#0a1a3c;margin:0}
+footer{background:#0a1a3c;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="Logo">
+<h1>WILL OF GOD MINISTRY</h1>
+<p>Mwl. Peter Francis Masanja</p>
+<p>Shinyanga - Tanzania | 0686771088</p>
+<a class="btn" href="#kitabu">📖 SOMA KITABU</a>
+<a class="btn btn2" href="https://wa.me/255686771088">WhatsApp</a>
+</header>
+
+<section>
+<h2>Karibu Will of God Ministry</h2>
+<p>Karibu kwenye huduma ya Mwl. Peter Francis Masanja. Tunahubiri Neno la Mungu na Maombi yenye nguvu. Mungu akubariki.</p>
+<p><b>Shetani hamwogopi mtu anayeomba sana, anamwogopa yule mwenye ufahamu na Neno la Mungu.</b></p>
+</section>
+
+<section id="kitabu">
+<h2 style="text-align:center;color:#0a1a3c;">📖 KITABU CHETU KIPYA</h2>
+<img src="jalada.png" class="book-cover">
+<h2 style="text-align:center;">UHUSIANO WA MAOMBI NA NENO LA MUNGU</h2>
+<p style="text-align:center;"><i>Siri ya Maombi Yenye Nguvu na Majibu - Na Mwl. Peter Francis Masanja</i></p>
+
+<p><b>Utangulizi:</b> Maombi bila Neno ni kelele. Neno bila maombi ni habari. Lakini Maombi + Neno = Nguvu. Yesu alimshinda Shetani kwa kusema "IMEANDIKWA."</p>
+
+<div class="sura"><h3>Sura 1: Mwombaji Bila Neno ni Kama Gari Bila Usukani</h3><p>Gari lina injini lakini bila usukani halifiki. Neno ndilo usukani wa maombi yako. "Neno lako ni taa ya miguu yangu." - Zaburi 119:105</p></div>
+
+<div class="sura"><h3>Sura 2: Ahadi za Mungu</h3><p>Siri, Nguvu, Uponyaji na Ulinzi. "Alituma neno lake akawaponya." - Zaburi 107:20. Mshike Mungu kwa Neno lake mwenyewe.</p></div>
+
+<div class="sura"><h3>Sura 3: Kujua Wajibu Wako</h3><p>Kuombea mvua, nchi na watumishi wa Mungu. Sio kazi ya wachungaji tu, ni wajibu wa kila muumini.</p></div>
+
+<div class="sura"><h3>Sura 4: Kujua Chanzo cha Tatizo</h3><p>Kama Daudi na Danieli, usiombe juu juu. Ingia ndani ya Neno, Mungu atakuonyesha mzizi wa tatizo.</p></div>
+
+<div class="sura"><h3>Sura 5: Kanuni za Maombi</h3><p>Nia njema, Imani, Jina la Yesu, na Roho Mtakatifu. Bila kanuni hizi maombi ni mbegu juu ya mwamba.</p></div>
+
+<div class="sura"><h3>Sura 6: Kujua Mapenzi ya Mungu</h3><p>Yesu Gethsemane: "Si mapenzi yangu, bali mapenzi yako." Neno ndilo mapenzi yake yaliyoandikwa.</p></div>
+
+<div class="sura"><h3>Sura 7: Kupigana Vita vya Kiroho</h3><p>Silaha ya Ukimya, Hekima, Neno na Maombi. "IMEANDIKWA" ndiyo upanga wetu.</p></div>
+
+<div class="sura"><h3>Sura 8: Kutambua Majira</h3><p>Kila jambo lina majira yake. Jifunze kusubiri majira ya Mungu bila kukata tamaa.</p></div>
+
+<div class="sura"><h3>Sura 9: Uwezo wa Mungu</h3><p>Aliyefungua Bahari ya Shamu na kumfufua Lazaro, huyo huyo anasikia maombi yako leo.</p></div>
+
+<div class="sura"><h3>Sura 10: Kujenga Imani</h3><p>Imani huja kwa kusikia Neno la Kristo. Soma Neno kila siku, imani itakua.</p></div>
+
+<div class="sura"><h3>Sura 11: Faida za Kuomba Kwa Neno</h3><p>Amani, uhakika wa majibu, ulinzi, ukuaji na ushindi dhidi ya dhambi.</p></div>
+
+<div class="sura"><h3>Sura 12: Madhara ya Kutokuomba</h3><p>Udhaifu wa kiroho, kuingia majaribuni na kushindwa na adui. Asiyeomba ni askari vitani bila silaha.</p></div>
+
+<p style="text-align:center;"><b>Hitimisho: IMEANDIKWA.</b><br>Omba kwa Neno. Simama juu ya Neno. Mungu akubariki.</p>
+<p style="text-align:center;"><a class="btn" href="https://wa.me/255686771088">Pata Kitabu Kamili - WhatsApp</a></p>
+</section>
+
+<footer>
+<p>Will of God Ministry - Mwl. Peter Francis Masanja<br>0686771088 | Shinyanga, Tanzania</p>
+</footer>
+
+</body>
+</html>
+---
+
+Ukishabadilisha, nitumie screenshot ya website mpya niione kitabu kimekaa vizuri?
+
+Umefanikiwa kupakia Jalada kama `jalada.png`?
