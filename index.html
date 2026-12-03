@@ -1,136 +1,91 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="sw">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The ministry of Mwl Peter Francis Masanja: Biblical teaching, holiness, spiritual growth and Christian publications.">
-  <title>Will of God Ministry | Mwl Peter Francis Masanja</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will of God Ministry - Vitabu</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 15px;background:white;position:sticky;top:0;box-shadow:0 2px 8px rgba(0,0,0,0.1);z-index:10}
+.logo-area{display:flex;align-items:center;gap:10px}
+.logo-area img{width:55px;height:55px;border-radius:50%;object-fit:cover;border:2px solid #d4af37}
+.logo-area b{color:#0a1a3c;font-size:15px;line-height:1.1}
+.logo-area small{color:#777}
+.hero{text-align:center;padding:25px 15px;background:#0a1a3c;color:white}
+.hero img{width:130px;height:130px;border-radius:50%;border:4px solid #d4af37;object-fit:cover;background:white}
+.hero h1{font-size:26px;color:#d4af37;margin:12px 0 5px}
+.hero p{color:#ddd;font-size:14px;line-height:1.5}
+.btn{display:inline-block;background:#d4af37;color:#0a1a3c;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:10px 5px}
+.btn-blue{background:#2e5bff;color:white}
+section{max-width:850px;margin:20px auto;padding:0 15px}
+.vitabu-title{text-align:center;color:#0a1a3c;font-size:24px;margin:20px 0}
+.book-card{background:white;border-radius:15px;box-shadow:0 2px 12px rgba(0,0,0,0.1);padding:20px;text-align:center;border-top:6px solid #d4af37;margin-bottom:25px}
+.book-card img{width:100%;max-width:360px;border-radius:10px;border:3px solid #d4af37}
+.book-card h2{color:#0a1a3c;margin:15px 0 5px;font-size:22px}
+.book-card i{color:#666}
+.sura{text-align:left;background:#fffdf0;border-left:5px solid #d4af37;padding:15px;margin:15px 0;border-radius:0 10px 10px 0}
+.sura h3{color:#0a1a3c;font-size:17px;margin-bottom:6px}
+.sura p{color:#444;font-size:14px;line-height:1.6}
+.sura b{color:#0a1a3c}
+footer{background:#0a1a3c;color:white;text-align:center;padding:25px}
+footer img{width:80px;height:80px;border-radius:50%;border:3px solid #d4af37;object-fit:cover;background:white}
+</style>
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="#home">
-    <img src="assets/ministry-logo.png" alt="Will of God Ministry logo">
-    <span>WILL OF GOD MINISTRY<small>MWL PETER FRANCIS MASANJA</small></span>
-  </a>
-  <div class="header-actions">
-    <button id="languageToggle" class="language-toggle" type="button" aria-label="Switch language">Kiswahili</button>
-    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu">☰</button>
-  </div>
-  <nav id="mainNav" aria-label="Main navigation">
-    <a href="#home" data-en="Home" data-sw="Mwanzo">Home</a>
-    <a href="#about" data-en="About" data-sw="Kuhusu">About</a>
-    <a href="#teachings" data-en="Teachings" data-sw="Mafundisho">Teachings</a>
-    <a href="#books" data-en="Books" data-sw="Vitabu">Books</a>
-    <a href="#sermons" data-en="Sermons" data-sw="Mahubiri">Sermons</a>
-    <a href="#prayer" data-en="Prayer" data-sw="Maombi">Prayer</a>
-    <a href="#contact" data-en="Contact" data-sw="Mawasiliano">Contact</a>
-  </nav>
+
+<header>
+<div class="logo-area"><img src="logo.png"><div><b>WILL OF GOD<br>MINISTRY</b><br><small>Shinyanga, Tanzania</small></div></div>
+<div style="font-size:28px;">☰</div>
 </header>
 
-<main>
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <p class="eyebrow" data-en="WILL OF GOD MINISTRY" data-sw="HUDUMA YA MAPENZI YA MUNGU">WILL OF GOD MINISTRY</p>
-      <h1 data-en="Teaching the Word. Serving God's Purpose." data-sw="Kufundisha Neno. Kutimiza Kusudi la Mungu.">Teaching the Word. Serving God's Purpose.</h1>
-      <p class="hero-intro" data-en="Welcome to the ministry of Mwl Peter Francis Masanja. Explore biblical teachings, Christian publications and messages that encourage faith and spiritual growth."
-         data-sw="Karibu katika huduma ya Mwl Peter Francis Masanja. Jifunze mafundisho ya Biblia, machapisho ya Kikristo na ujumbe unaotia moyo katika imani na ukuaji wa kiroho.">
-        Welcome to the ministry of Mwl Peter Francis Masanja. Explore biblical teachings, Christian publications and messages that encourage faith and spiritual growth.
-      </p>
-      <div class="hero-buttons">
-        <a class="button primary" href="#teachings" data-en="Explore teachings" data-sw="Soma mafundisho">Explore teachings</a>
-        <a class="button secondary" href="#contact" data-en="Contact the ministry" data-sw="Wasiliana na huduma">Contact the ministry</a>
-      </div>
-      <p class="scripture">“I have finished the work which thou gavest me to do.” <strong>— John 17:4</strong></p>
-    </div>
-    <div class="hero-logo-wrap"><img src="assets/ministry-logo.png" alt="Will of God Ministry emblem"></div>
-  </section>
+<div class="hero">
+<img src="logo.png">
+<h1>WILL OF GOD MINISTRY</h1>
+<p>Mwl. Peter Francis Masanja<br>Teaching the Word of God & The Power of Prayer<br>0686771088 | Shinyanga, Tanzania</p>
+<a class="btn" href="#vitabu">📚 ONA VITABU VYOTE ↓</a>
+</div>
 
-  <section id="about" class="section">
-    <div class="section-heading">
-      <p class="eyebrow" data-en="WHO WE ARE" data-sw="SISI NI NANI">WHO WE ARE</p>
-      <h2 data-en="About the Ministry" data-sw="Kuhusu Huduma">About the Ministry</h2>
-    </div>
-    <div class="two-column">
-      <div>
-        <h3 data-en="Our mission" data-sw="Dhamira yetu">Our mission</h3>
-        <p data-en="To teach the Word of God, encourage holy living, nurture spiritual growth and point people to a deeper relationship with Jesus Christ."
-           data-sw="Kufundisha Neno la Mungu, kuhimiza maisha ya utakatifu, kukuza ukuaji wa kiroho na kuwaelekeza watu katika uhusiano wa kina zaidi na Yesu Kristo.">
-          To teach the Word of God, encourage holy living, nurture spiritual growth and point people to a deeper relationship with Jesus Christ.
-        </p>
-      </div>
-      <div>
-        <h3 data-en="Our vision" data-sw="Maono yetu">Our vision</h3>
-        <p data-en="To see lives strengthened and transformed through the truth of Scripture and the Gospel of Jesus Christ."
-           data-sw="Kuona maisha ya watu yakiimarishwa na kubadilishwa kupitia kweli ya Maandiko na Injili ya Yesu Kristo.">
-          To see lives strengthened and transformed through the truth of Scripture and the Gospel of Jesus Christ.
-        </p>
-      </div>
-    </div>
-  </section>
+<section id="vitabu">
+<h2 class="vitabu-title">📚 VITABU VYETU</h2>
 
-  <section id="teachings" class="section section-tinted">
-    <div class="section-heading">
-      <p class="eyebrow" data-en="GROW IN THE WORD" data-sw="KUA KATIKA NENO">GROW IN THE WORD</p>
-      <h2 data-en="Bible Teachings" data-sw="Mafundisho ya Biblia">Bible Teachings</h2>
-      <p data-en="Biblical reflections and lessons for everyday Christian living." data-sw="Tafakari na mafundisho ya Biblia kwa maisha ya Kikristo ya kila siku.">Biblical reflections and lessons for everyday Christian living.</p>
-    </div>
-    <div class="cards">
-      <article class="card"><span class="card-icon">✦</span><h3 data-en="Holiness" data-sw="Utakatifu">Holiness</h3><p data-en="Reflections on living a life set apart for God." data-sw="Tafakari kuhusu kuishi maisha yaliyowekwa wakfu kwa Mungu.">Reflections on living a life set apart for God.</p></article>
-      <article class="card"><span class="card-icon">✦</span><h3 data-en="Faith and prayer" data-sw="Imani na maombi">Faith and prayer</h3><p data-en="Encouragement to trust God and remain steadfast in prayer." data-sw="Moyo wa kumtumaini Mungu na kudumu katika maombi.">Encouragement to trust God and remain steadfast in prayer.</p></article>
-      <article class="card"><span class="card-icon">✦</span><h3 data-en="Christian character" data-sw="Tabia ya Kikristo">Christian character</h3><p data-en="Learning to reflect the character of Jesus in daily life." data-sw="Kujifunza kuudhihirisha mfano wa Yesu katika maisha ya kila siku.">Learning to reflect the character of Jesus in daily life.</p></article>
-    </div>
-    <p class="note" data-en="New teaching articles will be added here. Check back for updates." data-sw="Makala mpya za mafundisho zitaongezwa hapa. Tembelea tena kupata masasisho.">New teaching articles will be added here. Check back for updates.</p>
-  </section>
+<!-- KITABU 1 -->
+<div class="book-card">
+<img src="jalada.png">
+<h2>UHUSIANO WA MAOMBI NA NENO LA MUNGU</h2>
+<p><i>Siri ya Maombi Yenye Nguvu na Majibu</i><br><b>Na Mwl. Peter Francis Masanja</b></p>
+<p style="margin:12px 0;color:#555;font-size:14px;line-height:1.6;">Maombi bila Neno ni kelele. Neno bila maombi ni habari. Lakini Maombi + Neno = Nguvu. Yesu alimshinda Shetani kwa kusema "IMEANDIKWA."</p>
 
-  <section id="books" class="section">
-    <div class="section-heading">
-      <p class="eyebrow" data-en="CHRISTIAN PUBLICATIONS" data-sw="MACHAPISHO YA KIKRISTO">CHRISTIAN PUBLICATIONS</p>
-      <h2 data-en="Books" data-sw="Vitabu">Books</h2>
-    </div>
-    <div class="book-feature">
-      <div class="book-placeholder"><span> SIRI YA<br>UTAKATIFU </span></div>
-      <div><h3>SIRI YA UTAKATIFU</h3>
-        <p><strong data-en="Author:" data-sw="Mwandishi:">Author:</strong> Mwl Peter Francis Masanja</p>
-        <p data-en="A Christian publication by the ministry. Information about availability and ordering will be added here."
-           data-sw="Kitabu cha Kikristo kilichoandikwa na mwandishi wa huduma hii. Taarifa za upatikanaji na kuagiza zitaongezwa hapa.">
-          A Christian publication by the ministry. Information about availability and ordering will be added here.
-        </p>
-        <a class="text-link" href="#contact" data-en="Enquire about this book" data-sw="Ulizia kuhusu kitabu hiki">Enquire about this book</a>
-      </div>
-    </div>
-  </section>
+<div class="sura"><h3>Sura 1: Mwombaji Bila Neno ni Kama Gari Bila Usukani</h3><p>Gari lina injini lakini bila usukani halifiki popote. Neno ndilo usukani wa maombi yako. <b>"Neno lako ni taa ya miguu yangu, na mwanga wa njia yangu." - Zaburi 119:105</b></p></div>
+<div class="sura"><h3>Sura 2: Ahadi za Mungu</h3><p>Siri, Nguvu, Uponyaji na Ulinzi ziko kwenye Ahadi. <b>"Alituma neno lake akawaponya." - Zaburi 107:20</b> Mshike Mungu kwa Neno lake mwenyewe.</p></div>
+<div class="sura"><h3>Sura 3: Kujua Wajibu Wako</h3><p>Kuombea mvua, nchi, na watumishi wa Mungu. Sio kazi ya wachungaji tu, ni wajibu wa kila muumini.</p></div>
+<div class="sura"><h3>Sura 4: Kujua Chanzo cha Tatizo</h3><p>Kama Daudi na Danieli, usiombe juu juu. Ingia ndani ya Neno, Mungu atakuonyesha mzizi wa tatizo lako.</p></div>
+<div class="sura"><h3>Sura 5: Kanuni za Maombi</h3><p>Nia njema, Imani, Jina la Yesu, na Roho Mtakatifu. Bila kanuni hizi maombi ni mbegu juu ya mwamba.</p></div>
+<div class="sura"><h3>Sura 6: Kujua Mapenzi ya Mungu</h3><p>Yesu Gethsemane: <b>"Si mapenzi yangu, bali mapenzi yako."</b> Neno ndilo mapenzi yake yaliyoandikwa.</p></div>
+<div class="sura"><h3>Sura 7: Kupigana Vita vya Kiroho</h3><p>Silaha ya Ukimya, Hekima, Neno na Maombi. Upanga wetu ni <b>"IMEANDIKWA"</b></p></div>
+<div class="sura"><h3>Sura 8: Kutambua Majira</h3><p>Kila jambo lina majira yake. Jifunze kusubiri majira ya Mungu bila kukata tamaa.</p></div>
+<div class="sura"><h3>Sura 9: Uwezo wa Mungu</h3><p>Aliyefungua Bahari ya Shamu na kumfufua Lazaro, huyo huyo anasikia maombi yako leo.</p></div>
+<div class="sura"><h3>Sura 10: Kujenga Imani</h3><p><b>"Imani huja kwa kusikia Neno la Kristo."</b> Soma Neno kila siku, imani itakua.</p></div>
+<div class="sura"><h3>Sura 11: Faida za Kuomba Kwa Neno</h3><p>Amani, uhakika wa majibu, ulinzi, ukuaji na ushindi dhidi ya dhambi.</p></div>
+<div class="sura"><h3>Sura 12: Madhara ya Kutokuomba</h3><p>Udhaifu wa kiroho, kuingia majaribuni na kushindwa na adui. Asiyeomba ni askari vitani bila silaha.</p></div>
 
-  <section id="sermons" class="section section-tinted">
-    <div class="section-heading"><p class="eyebrow" data-en="LISTEN AND LEARN" data-sw="SIKILIZA NA UJIFUNZE">LISTEN AND LEARN</p><h2 data-en="Sermons & Messages" data-sw="Mahubiri na Ujumbe">Sermons & Messages</h2></div>
-    <p class="centered" data-en="Audio and video messages will be published here. Visit this section for new ministry teachings."
-       data-sw="Mahubiri ya sauti na video yatachapishwa hapa. Tembelea sehemu hii kupata mafundisho mapya ya huduma.">Audio and video messages will be published here. Visit this section for new ministry teachings.</p>
-  </section>
+<p><b>Hitimisho: IMEANDIKWA.</b><br>Omba kwa Neno. Simama juu ya Neno. Mungu akubariki.</p>
+<a class="btn btn-blue" href="https://wa.me/255686771088">Pata Kitabu Kamili - WhatsApp</a>
+</div>
 
-  <section id="prayer" class="section">
-    <div class="section-heading"><p class="eyebrow" data-en="WE WOULD BE HONOURED TO PRAY WITH YOU" data-sw="TUNAFURAHI KUOMBA PAMOJA NAWE">WE WOULD BE HONOURED TO PRAY WITH YOU</p><h2 data-en="Prayer Requests" data-sw="Maombi">Prayer Requests</h2>
-    <p data-en="To share a prayer request, contact the ministry by WhatsApp or email. Please share only information you are comfortable sending."
-       data-sw="Kuwasilisha ombi la maombi, wasiliana na huduma kupitia WhatsApp au barua pepe. Tafadhali tuma taarifa unazojisikia kuwa huru kushiriki.">To share a prayer request, contact the ministry by WhatsApp or email. Please share only information you are comfortable sending.</p>
-    <a class="button primary" href="https://wa.me/255686771088?text=I%20would%20like%20to%20share%20a%20prayer%20request" target="_blank" rel="noopener" data-en="Send a prayer request on WhatsApp" data-sw="Tuma ombi la maombi WhatsApp">Send a prayer request on WhatsApp</a>
-    </div>
-  </section>
+<!-- KITABU 2 - Kama unacho kingine, niambie jina nitakuongezea hapa -->
+<div class="book-card" style="border-top-color:#2e5bff;">
+<img src="logo.png" style="border-color:#2e5bff;max-width:200px;">
+<h2>VITABU VINGINE VINAKUJA...</h2>
+<p>Mwalimu, ukiwa na Kitabu kingine, nitumie Jalada lake na Jina, nitakuwekea hapa chini ya hiki, ili vyote vionekane kwenye link moja.</p>
+<a class="btn" href="https://wa.me/255686771088">Tuma Kitabu Kingine</a>
+</div>
 
-  <section id="contact" class="section contact-section">
-    <div class="section-heading"><p class="eyebrow" data-en="GET IN TOUCH" data-sw="WASILIANA NASI">GET IN TOUCH</p><h2 data-en="Contact the Ministry" data-sw="Wasiliana na Huduma">Contact the Ministry</h2></div>
-    <div class="contact-grid">
-      <a class="contact-card" href="https://wa.me/255686771088" target="_blank" rel="noopener"><span>☏</span><small>WhatsApp</small><strong>+255 686 771 088</strong></a>
-      <a class="contact-card" href="tel:+255686771088"><span>☎</span><small data-en="Phone" data-sw="Simu">Phone</small><strong>0686 771 088</strong></a>
-      <a class="contact-card" href="mailto:pmasanja408@gmail.com"><span>✉</span><small>Email</small><strong>pmasanja408@gmail.com</strong></a>
-    </div>
-  </section>
-</main>
+</section>
 
 <footer>
-  <img src="assets/ministry-logo.png" alt="" aria-hidden="true">
-  <p><strong>WILL OF GOD MINISTRY</strong></p><p>MWL PETER FRANCIS MASANJA</p>
-  <p data-en="Will of God Ministry • Teaching the Word • Serving God's Purpose" data-sw="Huduma ya Mapenzi ya Mungu • Kufundisha Neno • Kutimiza Kusudi la Mungu">Will of God Ministry • Teaching the Word • Serving God's Purpose</p>
-  <small>© <span id="year"></span> Mwl Peter Francis Masanja. <span data-en="All rights reserved." data-sw="Haki zote zimehifadhiwa.">All rights reserved.</span></small>
+<img src="logo.png">
+<p style="margin-top:10px;"><b>WILL OF GOD MINISTRY</b><br>Mwl. Peter Francis Masanja<br>0686771088 | Shinyanga, Tanzania</p>
 </footer>
-<script src="script.js"></script>
+
 </body>
 </html>
